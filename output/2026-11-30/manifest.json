@@ -1,0 +1,54 @@
+{
+  "start_date": "2026-11-30",
+  "generated_at": "2026-11-29T19:48:40.795448",
+  "newsletters": [
+    {
+      "filename": "2026-11-30_月_泣けない夜の話.html",
+      "date": "2026-11-30",
+      "weekday": "月",
+      "subject": "泣けない夜の話",
+      "preview": "悲しいわけじゃないのに、なんとなく胸が重い夜があります。",
+      "preview_pattern": "A",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "short",
+      "theme": "泣けない夜"
+    },
+    {
+      "filename": "2026-12-01_火_夜に眠れない夜がある.html",
+      "date": "2026-12-01",
+      "weekday": "火",
+      "subject": "夜に眠れない夜がある",
+      "preview": "疲れているのに、目が冴えている。その夜のことを、少し話させてください。",
+      "preview_pattern": "B",
+      "subject_type": "statement",
+      "theme_direction": "夜の行動・習慣系",
+      "length": "short",
+      "theme": "眠れない夜の過ごし方・夜中に目が冴える理由"
+    },
+    {
+      "filename": "2026-12-03_木_距離を置くのは、冷たさじゃない。.html",
+      "date": "2026-12-03",
+      "weekday": "木",
+      "subject": "距離を置くのは、冷たさじゃない。",
+      "preview": "少し離れることで、やっと見えてくるものがある。",
+      "preview_pattern": "A",
+      "subject_type": "question",
+      "theme_direction": "人間関係・他者との距離系",
+      "length": "short",
+      "theme": "距離を置くことへの罪悪感"
+    },
+    {
+      "filename": "2026-12-05_土_自分の気持ちに気づけなくなるのは、感じることをやめてきたからかもしれない。.html",
+      "date": "2026-12-05",
+      "weekday": "土",
+      "subject": "自分の気持ちに気づけなくなるのは、感じることをやめてきたからかもしれない。",
+      "preview": "あなたは今、自分が何を感じているか、わかりますか？",
+      "preview_pattern": "C",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "long",
+      "theme": "感じることをやめてきた理由"
+    }
+  ]
+}
