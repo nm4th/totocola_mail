@@ -1,0 +1,54 @@
+{
+  "start_date": "2026-12-07",
+  "generated_at": "2026-12-06T19:45:48.665901",
+  "newsletters": [
+    {
+      "filename": "2026-12-07_月_感情を見失う夜のこと.html",
+      "date": "2026-12-07",
+      "weekday": "月",
+      "subject": "感情を見失う夜のこと",
+      "preview": "何を感じているのか、わからなくなることがあります。それは、疲れているサインかもしれません。",
+      "preview_pattern": "A",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "short",
+      "theme": "感情を見失う夜"
+    },
+    {
+      "filename": "2026-12-08_火_夜、眠れないのは疲れているから。.html",
+      "date": "2026-12-08",
+      "weekday": "火",
+      "subject": "夜、眠れないのは疲れているから。",
+      "preview": "体は横になっているのに、頭だけが動き続けている夜がある。",
+      "preview_pattern": "B",
+      "subject_type": "statement",
+      "theme_direction": "夜の行動・習慣系",
+      "length": "short",
+      "theme": "眠れない夜と体と頭のずれ"
+    },
+    {
+      "filename": "2026-12-10_木_距離を置くのは、冷たさじゃない。.html",
+      "date": "2026-12-10",
+      "weekday": "木",
+      "subject": "距離を置くのは、冷たさじゃない。",
+      "preview": "少し離れたくなるのは、あなたが疲れているサインかもしれません。",
+      "preview_pattern": "A",
+      "subject_type": "question",
+      "theme_direction": "人間関係・他者との距離系",
+      "length": "short",
+      "theme": "近いのに遠ざかりたくなる人間関係"
+    },
+    {
+      "filename": "2026-12-12_土_自分のことが急にわからなくなる夜に、起きていること。.html",
+      "date": "2026-12-12",
+      "weekday": "土",
+      "subject": "自分のことが急にわからなくなる夜に、起きていること。",
+      "preview": "それは弱さじゃなくて、何かのサインかもしれません。",
+      "preview_pattern": "C",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "long",
+      "theme": "自分の感情に気づけなくなる理由"
+    }
+  ]
+}
