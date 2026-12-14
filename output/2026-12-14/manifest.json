@@ -1,0 +1,54 @@
+{
+  "start_date": "2026-12-14",
+  "generated_at": "2026-12-14T03:02:23.809313",
+  "newsletters": [
+    {
+      "filename": "2026-12-14_月_泣けない夜の話.html",
+      "date": "2026-12-14",
+      "weekday": "月",
+      "subject": "泣けない夜の話",
+      "preview": "涙が出ないのは、強いからじゃないかもしれない。",
+      "preview_pattern": "A",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "short",
+      "theme": "泣けない夜"
+    },
+    {
+      "filename": "2026-12-15_火_夜が短くなる習慣.html",
+      "date": "2026-12-15",
+      "weekday": "火",
+      "subject": "夜が短くなる習慣",
+      "preview": "寝る前だけがいつも慌ただしい。そのことに気づいていますか。",
+      "preview_pattern": "B",
+      "subject_type": "statement",
+      "theme_direction": "夜の行動・習慣系",
+      "length": "short",
+      "theme": "寝る前だけ慌ただしい夜の習慣"
+    },
+    {
+      "filename": "2026-12-17_木_距離を置くのは、冷たさじゃない。.html",
+      "date": "2026-12-17",
+      "weekday": "木",
+      "subject": "距離を置くのは、冷たさじゃない。",
+      "preview": "少し離れてみて、はじめてわかることがある気がします。",
+      "preview_pattern": "A",
+      "subject_type": "question",
+      "theme_direction": "人間関係・他者との距離系",
+      "length": "short",
+      "theme": "距離を置くことへの罪悪感"
+    },
+    {
+      "filename": "2026-12-19_土_自分の気持ちに気づけなくなるのは、なぜだと思いますか。.html",
+      "date": "2026-12-19",
+      "weekday": "土",
+      "subject": "自分の気持ちに気づけなくなるのは、なぜだと思いますか。",
+      "preview": "嬉しいのか、悲しいのか、わからない夜がありませんか？",
+      "preview_pattern": "C",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "long",
+      "theme": "自分の感情に気づけなくなる理由"
+    }
+  ]
+}
