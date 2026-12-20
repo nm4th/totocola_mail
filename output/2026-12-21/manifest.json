@@ -1,0 +1,54 @@
+{
+  "start_date": "2026-12-21",
+  "generated_at": "2026-12-20T16:38:15.870530",
+  "newsletters": [
+    {
+      "filename": "2026-12-21_月_心がざわつく夜の理由.html",
+      "date": "2026-12-21",
+      "weekday": "月",
+      "subject": "心がざわつく夜の理由",
+      "preview": "何かが引っかかっているのに、それが何かわからない。",
+      "preview_pattern": "A",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "short",
+      "theme": "心のざわつきの正体がわからない夜"
+    },
+    {
+      "filename": "2026-12-22_火_寝る前の習慣を、一つ減らした。.html",
+      "date": "2026-12-22",
+      "weekday": "火",
+      "subject": "寝る前の習慣を、一つ減らした。",
+      "preview": "何かを足さなくても、夜はちゃんと整っていく気がします。",
+      "preview_pattern": "B",
+      "subject_type": "statement",
+      "theme_direction": "夜の行動・習慣系",
+      "length": "short",
+      "theme": "寝る前のルーティンを減らす夜"
+    },
+    {
+      "filename": "2026-12-24_木_距離を置くのは、冷たいこと？.html",
+      "date": "2026-12-24",
+      "weekday": "木",
+      "subject": "距離を置くのは、冷たいこと？",
+      "preview": "少し離れることで、やっと見えてくるものがあります。",
+      "preview_pattern": "A",
+      "subject_type": "question",
+      "theme_direction": "人間関係・他者との距離系",
+      "length": "short",
+      "theme": "人との距離を置きたくなる夜"
+    },
+    {
+      "filename": "2026-12-26_土_感情に気づけなくなっているのは、疲れているからかもしれない。.html",
+      "date": "2026-12-26",
+      "weekday": "土",
+      "subject": "感情に気づけなくなっているのは、疲れているからかもしれない。",
+      "preview": "あなたの感情は、ちゃんとそこにありますか？",
+      "preview_pattern": "C",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "long",
+      "theme": "自分の感情に気づけなくなる理由"
+    }
+  ]
+}
