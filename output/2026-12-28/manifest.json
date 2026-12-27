@@ -1,0 +1,54 @@
+{
+  "start_date": "2026-12-28",
+  "generated_at": "2026-12-27T17:41:57.925208",
+  "newsletters": [
+    {
+      "filename": "2026-12-28_月_泣けない夜の話。.html",
+      "date": "2026-12-28",
+      "weekday": "月",
+      "subject": "泣けない夜の話。",
+      "preview": "涙が出ないのは、強いからじゃないかもしれません。",
+      "preview_pattern": "A",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "short",
+      "theme": "泣けない夜"
+    },
+    {
+      "filename": "2026-12-29_火_寝る前の習慣を、一つだけ変えた。.html",
+      "date": "2026-12-29",
+      "weekday": "火",
+      "subject": "寝る前の習慣を、一つだけ変えた。",
+      "preview": "何かを足したわけじゃない。ただ、一つだけ引いてみた夜の話。",
+      "preview_pattern": "B",
+      "subject_type": "statement",
+      "theme_direction": "夜の行動・習慣系",
+      "length": "short",
+      "theme": "寝る前のルーティンを一つだけ変える"
+    },
+    {
+      "filename": "2026-12-31_木_距離を置くのは、冷たさじゃない。.html",
+      "date": "2026-12-31",
+      "weekday": "木",
+      "subject": "距離を置くのは、冷たさじゃない。",
+      "preview": "少し離れたくなるのは、あなたが疲れているサインかもしれません。",
+      "preview_pattern": "A",
+      "subject_type": "question",
+      "theme_direction": "人間関係・他者との距離系",
+      "length": "short",
+      "theme": "近いのに離れたくなる人間関係"
+    },
+    {
+      "filename": "2027-01-02_土_感情に気づけなくなってきたな、と思う夜はありませんか。.html",
+      "date": "2027-01-02",
+      "weekday": "土",
+      "subject": "感情に気づけなくなってきたな、と思う夜はありませんか。",
+      "preview": "何を感じているのか、わからなくなることがある。",
+      "preview_pattern": "C",
+      "subject_type": "reason",
+      "theme_direction": "自分の内側・感情系",
+      "length": "long",
+      "theme": "自分の感情に気づけなくなる理由"
+    }
+  ]
+}
